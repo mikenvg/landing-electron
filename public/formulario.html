@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crear perfil | Central IT</title>
+    <link rel="stylesheet" href="./styles/styles.css">
+</head>
+
+<body>
+
+    <header>
+        <a class="logo" href="./index.html">✦ Central IT</a>
+
+        <nav>
+            <a href="./index.html">Plataforma</a>
+            <a href="./index.html#alerts">Integraciones</a>
+            <a href="./index.html#alerts">Seguridad</a>
+            <a href="./index.html#alerts">Ciclo</a>
+        </nav>
+
+        <div class="buttons">
+            <button class="login">Iniciar sesión</button>
+        </div>
+    </header>
+
+    <main class="form-page">
+        <div class="form-intro">
+            <p class="small-text">REGISTRO CENTRAL IT</p>
+            <h1>Crea tu perfil</h1>
+            <p>Regístrate para recibir información sobre el programa y dar el siguiente paso en tu formación en ciberseguridad.</p>
+        </div>
+
+    <form class="contact-form" data-formulario-registro>
+
+        <div class="form-errors" role="alert" data-errores hidden>
+            <ul></ul>
+        </div>
+
+        <div class="form-grid">
+            <div class="field">
+                <label for="nombre">Nombre</label>
+                <input
+                    type="text"
+                    id="nombre"
+                    name="nombre"
+                    autocomplete="given-name"
+                    maxlength="120"
+                    required
+                >
+        </div>
+
+        <div class="field">
+            <label for="apellidos">Apellidos</label>
+                <input
+                    type="text"
+                    id="apellidos"
+                    name="apellidos"
+                    autocomplete="family-name"
+                    maxlength="120"
+                    required
+                >
+            
+        </div>
+
+        <div class="field">
+            <label for="dni">DNI / NIE</label>
+                <input
+                    type="text"
+                    id="dni"
+                    name="dni"
+                    autocomplete="off"
+                    pattern="[0-9XYZxyz][0-9]{7}[A-Za-z]"
+                    maxlength="9"
+                    placeholder="12345678Z"
+                    required
+                >
+        </div>
+
+        <div class="field">
+            <label for="correo">Correo electrónico</label>
+                <input
+                    type="email"
+                    id="correo"
+                    name="correo"
+                    autocomplete="email"
+                    maxlength="254"
+                    required
+                >
+        </div>
+
+        <div class="field">
+            <label for="telefono">Teléfono</label>
+                <input
+                    type="tel"
+                    id="telefono"
+                    name="telefono"
+                    autocomplete="tel"
+                    maxlength="25"
+                    required
+                >
+        </div>
+
+        <div class="field">
+            <label for="modalidad">Modalidad preferida</label>
+            <select id="modalidad" name="modalidad" required>
+                <option value="" disabled selected>
+                    Selecciona una opción
+                </option>
+                <option value="presencial">
+                    Presencial
+                </option>
+                <option value="online">
+                    Online
+                </option>
+                <option value="hibrida">
+                    Híbrida
+                </option>
+            </select>
+        </div>
+
+        <div class="field field-full">
+            <label for="mensaje">¿Qué te gustaría aprender?</label>
+            <textarea
+                id="mensaje"
+                name="mensaje"
+                maxlength="1000"
+                placeholder="Cuéntanos brevemente tus objetivos..."
+            ></textarea>
+        </div>
+    </div>
+
+    <div class="form-footer">
+        <label class="privacy" for="privacidad">
+            <input
+                type="checkbox"
+                id="privacidad"
+                name="privacidad"
+                value="si"
+                required
+            >
+            <span>
+                Acepto que Central IT utilice mis datos para gestionar mi
+                registro y mantenerme informado.
+            </span>
+        </label>
+
+        <button class="submit-form" type="submit">Crear perfil →</button>
+    </div>
+</form>
+       
+    </main>
+
+    <script src="./scripts/app.js"></script>
+</body>
+</html>

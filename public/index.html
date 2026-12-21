@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Central IT</title>
+    <link rel="stylesheet" href="./styles/styles.css">
+</head>
+
+<body>
+
+    <!-- Barra de navegación -->
+    <header>
+        <div class="logo">✦ Central IT</div> 
+
+        <nav>
+            <a href="#">Plataforma</a>
+            <a href="#">Integraciones</a>
+            <a href="#">Seguridad</a>
+            <a href="#">Ciclo</a>
+        </nav>
+
+        <div class="buttons">
+            <button class="login">Iniciar sesión</button>
+            <a class="formu" href="./formulario.html" data-registro-accion>Registrarse</a>
+        </div>
+    </header>
+
+
+    <!-- Primera sección -->
+    <section class="hero">
+
+        <div class="hero-text">
+            <p class="small-text">CERTIFICADO DE PROFESIONALIDAD EN VIGO</p>
+
+            <div class="welcome-message" data-bienvenida hidden>
+                <span class="welcome-label">Perfil registrado</span>
+                <strong>Bienvenido <span data-bienvenida-nombre></span></strong>
+                <span>con DNI <span data-bienvenida-dni></span></span>
+            </div>
+
+            <h1>
+                Fórmate antes de que sea demasiado tarde
+            </h1>
+
+            <p>
+                Accede a clases con los mejores profesionales del sector y aprende a protegerte ante las amenazas.
+            </p>
+
+            <button class="access">Obtener acceso anticipado →</button>
+        </div>
+
+        <div class="hero-box">
+            <div class="square">
+                <img src="./media/lock.webp" alt="Ilustración de un candado digital">
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- Segunda sección -->
+    <section class="alerts">
+
+        <h2>
+            Diseñado para los alumnos<br>
+            <span>que realmente importan</span>
+        </h2>
+
+        <p class="subtitle">
+            Central IT facilita todo lo que tenga que ver con tu educación en ciberseguridad. 
+        </p>
+
+        <div class="cards">
+
+            <div class="card">
+                <div class="icon">
+                    <img src="./media/1.png" alt="Capas de protección">
+                </div>
+                    <h3>Entiende cada capa</h3>
+                <p>
+                    Aprende cómo se protegen los sistemas y reconoce
+                    las amenazas antes de que se conviertan en un problema.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="icon">
+                    <img src="./media/2.png" alt="Investigación de amenazas">
+                </div>
+                    <h3>Investiga el origen</h3>
+                <p>
+                    No te quedes en la alerta: aprende a analizar cada caso
+                    y a seguir las pistas hasta encontrar la causa.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="icon">
+                    <img src="./media/3.png" alt="Priorización de amenazas">
+                </div>
+                    <h3>Prioriza lo importante</h3>
+                <p>
+                    Descubre cómo distinguir una amenaza real del ruido
+                    y decide qué debes investigar primero.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="icon">
+                    <img src="./media/4.png" alt="Aprendizaje con casos reales">
+                </div>
+                    <h3>Aprende con casos reales</h3>
+                <p>
+                    Cada ejercicio refuerza tus conocimientos y te prepara
+                    para responder mejor ante la siguiente amenaza.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="./scripts/app.js"></script>
+</body>
+</html>
